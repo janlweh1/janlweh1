@@ -1,5 +1,5 @@
 # 💫 About Me:
-trying to learn and survive 
+learning
 
 
 # 💻 Tech Stack:
